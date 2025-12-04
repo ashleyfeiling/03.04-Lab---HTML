@@ -1,0 +1,252 @@
+/* Downtown Donuts Style Guide
+ * ===========================
+ * Fonts: Italianno (display/brand), Montserrat (primary)
+ * Colors: Dark Green, Saffron, Sea Salt, Cool Gray, Black
+ */
+
+/* ========================================
+   1. Google Fonts Import
+   ======================================== */
+@import url('https://fonts.googleapis.com/css2?family=Italianno&family=Montserrat:ital,wght@0,400;1,400&display=swap');
+
+/* ========================================
+   2. CSS Custom Properties
+   ======================================== */
+:root {
+  /* Color Palette */
+  --color-dark-green: #10291D;
+  --color-saffron: #F7C64A;
+  --color-sea-salt: #F7F7F7;
+  --color-cool-gray: #9A9A9A;
+  --color-black: #000000;
+
+  /* Typography */
+  --font-display: 'Italianno', cursive;
+  --font-primary: 'Montserrat', sans-serif;
+}
+
+/* ========================================
+   3. Base Styles
+   ======================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-style: normal;
+  background-color: var(--color-sea-salt);
+  color: var(--color-black);
+}
+
+/* ========================================
+   4. Typography - Headings
+   ======================================== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1rem;
+}
+
+h6 {
+  font-size: 0.875rem;
+}
+
+/* ========================================
+   5. Typography - Body Text
+   ======================================== */
+p {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+/* ========================================
+   6. Brand Title - Italianno Font
+   Use ONLY for "Downtown Donuts" in headings
+   or decorative elements. NOT for body text.
+   ======================================== */
+.brand-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1.brand-title {
+  font-size: 4rem;
+}
+
+h2.brand-title {
+  font-size: 3rem;
+}
+
+h3.brand-title {
+  font-size: 2.5rem;
+}
+
+/* ========================================
+   7. Emphasis & Quotes - Montserrat Italic
+   Optional italic for quotes, references, emphasis
+   ======================================== */
+blockquote {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-style: italic;
+  margin: 1.5rem 0;
+  padding-left: 1rem;
+  border-left: 4px solid var(--color-saffron);
+}
+
+cite {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-style: italic;
+}
+
+.text-emphasis,
+.text-quote {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* ========================================
+   8. Lists
+   ======================================== */
+ul, ol {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* ========================================
+   9. Section Backgrounds
+   ======================================== */
+
+/* Light background (default) - Sea Salt with Black text */
+.bg-light {
+  background-color: var(--color-sea-salt);
+  color: var(--color-black);
+}
+
+/* Dark background - Dark Green with Sea Salt text */
+.bg-dark {
+  background-color: var(--color-dark-green);
+  color: var(--color-sea-salt);
+}
+
+.bg-dark h1,
+.bg-dark h2,
+.bg-dark h3,
+.bg-dark h4,
+.bg-dark h5,
+.bg-dark h6,
+.bg-dark p,
+.bg-dark li {
+  color: var(--color-sea-salt);
+}
+
+/* ========================================
+   10. Decorative Elements - Saffron
+   ======================================== */
+.divider {
+  border: none;
+  height: 2px;
+  background-color: var(--color-saffron);
+  margin: 1.5rem 0;
+}
+
+.decorative {
+  color: var(--color-saffron);
+}
+
+.decorative-border {
+  border-color: var(--color-saffron);
+}
+
+/* Logo styling for dark backgrounds */
+.logo-dark {
+  color: var(--color-saffron);
+}
+
+/* ========================================
+   11. Utility Classes
+   ======================================== */
+
+/* Tertiary/small details - Cool Gray (use sparingly) */
+.text-tertiary {
+  color: var(--color-cool-gray);
+}
+
+.accent {
+  color: var(--color-cool-gray);
+}
+
+/* Text colors */
+.text-dark {
+  color: var(--color-black);
+}
+
+.text-light {
+  color: var(--color-sea-salt);
+}
+
+.text-saffron {
+  color: var(--color-saffron);
+}
+
+/* ========================================
+   12. Images
+   ======================================== */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ========================================
+   13. Sections
+   ======================================== */
+section {
+  padding: 1rem 0;
+}
